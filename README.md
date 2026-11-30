@@ -4,9 +4,9 @@
 
 1,000 real .dev one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [101,565 names on .dev](https://unique.domains/tld/dev); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [101,647 names on .dev](https://unique.domains/tld/dev); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-50,473 one-word .dev names are free to register today. Cheapest first year $5.60 at Dynadot, renewal $12.50 there. 30 .dev sales in the last 12 months, median $912.
+50,576 one-word .dev names are free to register today. Cheapest first year $5.60 at Dynadot, renewal $12.50 there. 30 .dev sales in the last 12 months, median $912.
 
 Live page: [unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=top_tld_page)
 
@@ -33,24 +33,24 @@ The first 20 rows of the file, in the file's order.
 | domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | bugler.dev        | available | —              | —             | high           | low    | 6      |
-| vowmaker.dev      | available | $17            | —             | high           | low    | 8      |
+| vowmaker.dev      | available | $8.48          | $12.62        | high           | low    | 8      |
 | installations.dev | premium   | $106.80        | $106.80       | high           | low    | 13     |
-| grinning.dev      | available | $10.98         | $20.98        | high           | low    | 8      |
-| aftershow.dev     | available | $8.20          | $12.20        | high           | low    | 9      |
-| atomiser.dev      | available | $10.99         | $14.99        | high           | low    | 8      |
-| superaction.dev   | available | $10.99         | $14.99        | high           | low    | 11     |
+| grinning.dev      | available | $8.20          | $12.20        | high           | low    | 8      |
+| aftershow.dev     | available | $8.48          | $12.62        | high           | low    | 9      |
+| atomiser.dev      | available | $17            | $14.99        | high           | low    | 8      |
+| superaction.dev   | available | $8.48          | $12.62        | high           | low    | 11     |
 | gnarly.dev        | resell    | —              | —             | high           | low    | 6      |
 | talkie.dev        | resell    | —              | —             | high           | low    | 6      |
 | tsn.dev           | premium   | $89.20         | —             | high           | low    | 3      |
-| strained.dev      | available | $10.98         | $20.98        | high           | low    | 8      |
+| strained.dev      | available | $8.48          | $12.62        | high           | low    | 8      |
 | topsyturvy.dev    | available | $10.98         | $20.98        | high           | high   | 11     |
 | sexology.dev      | available | —              | —             | high           | low    | 8      |
-| lectionary.dev    | available | $10.98         | $20.98        | high           | low    | 10     |
+| lectionary.dev    | available | $10.99         | $14.99        | high           | low    | 10     |
 | argonlike.dev     | available | —              | —             | high           | high   | 9      |
-| cupping.dev       | available | $10.98         | $20.98        | high           | low    | 7      |
+| cupping.dev       | available | $7.48          | $20.98        | high           | low    | 7      |
 | brightness.dev    | premium   | $106.80        | $106.80       | high           | low    | 10     |
 | llm.dev           | premium   | —              | —             | high           | low    | 3      |
-| inventionist.dev  | available | $10.99         | $14.99        | high           | low    | 12     |
+| inventionist.dev  | available | $17            | $14.99        | high           | low    | 12     |
 | cancelled.dev     | available | $8.20          | $12.20        | high           | low    | 9      |
 
 ## What is in the data
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 26,593 names in the live list today.
+- The files hold 1,000 rows of the 27,008 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
