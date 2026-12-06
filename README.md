@@ -1,22 +1,22 @@
-# 58,176 Available One-Word .dev Domains
+# 60,666 Available One-Word .dev Domains
 
-58,176 one-word .dev names are free to register today, from $7.48 the first year at Namecheap. Renewal there $20.98, three times the first year. 30 .dev sales in the last 12 months, median $912.
+60,666 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 31 .dev sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 58,176 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
+**[See all 60,666 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
 
 **How many one-word .dev domains are still available?**
 
-58,176 of the 112,566 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+60,666 of the 115,378 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .dev domain cost?**
 
-Namecheap is the cheapest first year today at $7.48, and renews at $20.98.
+Dynadot is the cheapest first year today at $8, and renews at $12.50.
 
 **What do .dev domains sell for?**
 
-30 .dev sales in the last 12 months, median $912.
+31 .dev sales in the last 12 months, median $1,000.
 
 ## Download
 
@@ -44,13 +44,13 @@ The first 20 names of the file in alphabetical order.
 | about.dev         | premium   | $830.72        | $830.72       | low    | 5      |
 | absorbed.dev      | available | $10.99         | $14.99        | low    | 8      |
 | abstrusity.dev    | available | $10.98         | $20.98        | low    | 10     |
+| accessorise.dev   | available | $8.48          | $12.62        | low    | 11     |
 | acclaiming.dev    | available | $8.48          | $12.62        | low    | 10     |
 | accredition.dev   | available | $8.48          | $12.62        | low    | 11     |
 | acidulousness.dev | available | —              | —             | low    | 13     |
 | actionary.dev     | available | $8.48          | $12.62        | low    | 9      |
 | additionary.dev   | available | —              | —             | high   | 11     |
 | addons.dev        | available | —              | —             | medium | 6      |
-| adductive.dev     | available | $8.48          | $12.62        | low    | 9      |
 | adenotomy.dev     | available | —              | —             | high   | 9      |
 | admissible.dev    | available | $8.48          | $12.62        | low    | 10     |
 | adventured.dev    | available | —              | —             | low    | 10     |
@@ -58,8 +58,8 @@ The first 20 names of the file in alphabetical order.
 | adverse.dev       | premium   | $57.82         | $57.82        | low    | 7      |
 | aerodynamics.dev  | available | $7.48          | $20.98        | low    | 12     |
 | aerosolise.dev    | available | $8.48          | $12.62        | low    | 10     |
-| affects.dev       | available | $10.99         | $14.99        | low    | 7      |
 | aftershow.dev     | available | $8.48          | $12.62        | low    | 9      |
+| ahinsa.dev        | available | $17            | —             | low    | 6      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 38,190 names in the live list today.
+- The files hold 1,000 rows of the 41,695 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=related_tld_page)
