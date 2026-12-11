@@ -1,14 +1,14 @@
-# 73,178 Available One-Word .dev Domains
+# 75,738 Available One-Word .dev Domains
 
-73,178 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 31 .dev sales in the last 12 months, median $1,000.
+75,738 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 31 .dev sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 73,178 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
+**[See all 75,738 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
 
 **How many one-word .dev domains are still available?**
 
-73,178 of the 129,469 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+75,738 of the 132,232 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .dev domain cost?**
 
@@ -48,18 +48,18 @@ The first 20 names of the file in alphabetical order.
 | absorbed.dev      | available | $8.20          | $12.20        | low    | 8      |
 | abstrusity.dev    | available | $17            | $20.98        | low    | 10     |
 | acaricide.dev     | available | $10.99         | $14.99        | low    | 9      |
-| acetalise.dev     | available | $10.99         | $14.99        | low    | 9      |
 | achatinella.dev   | available | $8.20          | $12.20        | low    | 11     |
 | acidulousness.dev | available | —              | —             | low    | 13     |
 | actionary.dev     | available | $8.48          | $12.62        | low    | 9      |
 | additionary.dev   | available | —              | —             | high   | 11     |
 | adenotomy.dev     | available | —              | —             | high   | 9      |
-| adventured.dev    | available | —              | —             | low    | 10     |
+| adventured.dev    | available | $8.48          | $12.62        | low    | 10     |
 | adverse.dev       | premium   | $57.82         | $57.82        | low    | 7      |
 | aerodynamics.dev  | available | $7.48          | $20.98        | low    | 12     |
 | aftershow.dev     | available | $8.48          | $12.62        | low    | 9      |
 | agroclimate.dev   | available | $8.48          | $12.62        | low    | 11     |
 | ailment.dev       | available | $10.99         | $14.99        | low    | 7      |
+| airily.dev        | available | $10.99         | $14.99        | low    | 6      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 55,301 names in the live list today.
+- The files hold 1,000 rows of the 58,275 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
