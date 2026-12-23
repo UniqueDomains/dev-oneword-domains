@@ -1,14 +1,14 @@
-# 105,903 Available One-Word .dev Domains
+# 109,395 Available One-Word .dev Domains
 
-105,903 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 29 .dev sales in the last 12 months, median $1,295.
+109,395 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 29 .dev sales in the last 12 months, median $1,295.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 105,903 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
+**[See all 109,395 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
 
 **How many one-word .dev domains are still available?**
 
-105,903 of the 164,168 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+109,395 of the 168,039 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .dev domain cost?**
 
@@ -52,9 +52,9 @@ The first 20 names of the file in alphabetical order.
 | achromatize.dev   | available | $8.48          | $12.62        | low    | 11     |
 | acidulousness.dev | available | —              | —             | low    | 13     |
 | actionary.dev     | available | $8.48          | $12.62        | low    | 9      |
+| actograph.dev     | available | $8.48          | $12.62        | low    | 9      |
 | adboard.dev       | available | $17            | —             | low    | 7      |
 | adenylation.dev   | available | $8.75          | $12.87        | low    | 11     |
-| adessive.dev      | available | $10.99         | $14.99        | low    | 8      |
 | adventured.dev    | available | $8.48          | $12.62        | low    | 10     |
 | adverse.dev       | premium   | $57.82         | $57.82        | low    | 7      |
 | aerodynamics.dev  | available | $7.48          | $20.98        | low    | 12     |
