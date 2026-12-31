@@ -1,14 +1,14 @@
-# 136,769 Available One-Word .dev Domains
+# 142,487 Available One-Word .dev Domains
 
-136,769 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 28 .dev sales in the last 12 months, median $1,792.
+142,487 one-word .dev names are free to register today. Cheapest first year $8 at Dynadot, renewal $12.50 there. 28 .dev sales in the last 12 months, median $1,792.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 136,769 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
+**[See all 142,487 names at unique.domains/tld/dev](https://unique.domains/tld/dev?utm_source=github&utm_medium=referral&utm_campaign=repo_dev_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/dev-oneword-domains/raw/main/dev.json) • [.com list (30,662 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (110,468 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/dev-oneword-domains/stargazers)
 
 **How many one-word .dev domains are still available?**
 
-136,769 of the 196,844 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+142,487 of the 202,774 .dev names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .dev domain cost?**
 
@@ -40,12 +40,14 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abaxile.dev       | available | $8.48          | $12.62        | low    | 7      |
 | ablaqueate.dev    | available | $10.99         | $14.99        | low    | 10     |
 | aborigen.dev      | available | $8.48          | $12.62        | low    | 8      |
 | about.dev         | premium   | $843.70        | $843.70       | medium | 5      |
 | abridgedly.dev    | available | $8.48          | $12.62        | low    | 10     |
 | abstractify.dev   | available | $8.48          | $12.62        | low    | 11     |
 | acarnidine.dev    | available | $10.99         | $14.99        | low    | 10     |
+| accessions.dev    | available | $17            | $12.62        | low    | 10     |
 | accipitrary.dev   | available | $8.48          | $12.62        | low    | 11     |
 | accusant.dev      | available | $10.99         | $14.99        | low    | 8      |
 | achatinella.dev   | available | $8.20          | $12.20        | low    | 11     |
@@ -54,12 +56,10 @@ The first 20 names of the file in alphabetical order.
 | acpi.dev          | premium   | $106.80        | $106.80       | low    | 4      |
 | actionary.dev     | available | $8.48          | $12.62        | low    | 9      |
 | actograph.dev     | available | $8.48          | $12.62        | low    | 9      |
+| adaptationist.dev | available | $8.48          | $12.62        | low    | 13     |
 | adboard.dev       | available | $17            | —             | low    | 7      |
 | adenylation.dev   | available | $8.75          | $12.87        | low    | 11     |
 | admissibly.dev    | available | $8.20          | $12.20        | low    | 10     |
-| adverse.dev       | premium   | $57.82         | $57.82        | low    | 7      |
-| aerodynamics.dev  | available | $7.48          | $20.98        | low    | 12     |
-| aerostatics.dev   | available | $10.99         | $14.99        | low    | 11     |
 
 ## What is in the data
 
